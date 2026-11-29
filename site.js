@@ -4,11 +4,9 @@
   const menu = menuId ? document.getElementById(menuId) : null;
 
   if (menuButton && menu) {
-    menuButton.setAttribute('aria-label', 'Open navigation');
     const setMenu = (open, moveFocus = false) => {
       menu.classList.toggle('is-open', open);
       menuButton.setAttribute('aria-expanded', String(open));
-      menuButton.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
       if (open && moveFocus) menu.querySelector('a')?.focus();
       if (!open && menu.contains(document.activeElement)) menuButton.focus();
     };
