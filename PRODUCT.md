@@ -2,7 +2,7 @@
 
 ## Purpose
 
-MoldGuard is a real IoT product being built and sold as a one-time hardware purchase: room sensing, a Mold Risk Index, a built-in thermoelectric dehumidifier, and companion app access by request. The public site is a sales funnel: every path ends at a conversation or quotation request, never checkout.
+MoldGuard is a one-time hardware purchase for keeping one small enclosed room under control: room sensing, a Mold Risk Index, a built-in thermoelectric dehumidifier, and a companion app included with the device. The public site is a sales funnel: every path ends at a conversation or quotation request, never checkout.
 
 ## Offer
 
@@ -13,7 +13,7 @@ MoldGuard is a real IoT product being built and sold as a one-time hardware purc
 - Customer-facing enclosure dimensions may use **Approx. 318 × 255 × 159 mm** only when qualified as a source measurement from the supplied GLB; otherwise omit them.
 - The exact numeric automation threshold is unresolved and is not customer-facing. Use qualitative risk language instead.
 - Not a mold diagnostic and no guaranteed prevention. Existing mold requires professional remediation.
-- App/dashboard values remain illustrative and labelled. No app-store listing exists; app access is provided by request.
+- App/dashboard values remain illustrative and labelled. The companion app is included with the device; the site does not ask visitors to request separate access.
 
 ## Copy and claims
 
@@ -39,7 +39,7 @@ MoldGuard is presented as a system that reasons about humidity, temperature, and
 | `/features` | Mold-specific intelligence, built-in dehumidification, comparison, and limitations |
 | `/how-it-works` | Sense → analyze → respond → protect loop, one-room setup, and FAQ |
 | `/contact` | Quotation request, direct contact, next steps, and team |
-| `/download` | App-access-by-request page, QR handoff, and non-clickable pending store badges |
+| `/download` | Companion app included with MoldGuard; QR handoff and illustrative app screens |
 
 ## Technical status
 
@@ -56,7 +56,7 @@ MoldGuard is presented as a system that reasons about humidity, temperature, and
 ## Current acceptance criteria
 
 - Every route renders without horizontal overflow.
-- One small enclosed room, built-in thermoelectric dehumidifier, PHP 9,994 one-time price, no subscription, and app access by request remain consistent.
+- One small enclosed room, built-in thermoelectric dehumidifier, PHP 9,994 one-time price, no subscription, companion app included with the device, and no separate app-access request remain consistent.
 - Demo values remain explicitly illustrative.
 - Forms expose labels, validation, and a truthful fallback.
 - Static checks and browser QA run before release.

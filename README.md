@@ -12,7 +12,7 @@ Live: https://attilahuns288452.github.io/moldguard-promo-site/
 | `features.html` | Features | risk engine · built-in dehumidification · comparison · limitations |
 | `how-it-works.html` | How it works | closed loop · one-room setup · FAQ · CTA |
 | `contact.html` | Contact | quote form · direct channels · next steps · team roster |
-| `download.html` | App access by request | QR handoff · non-clickable pending store badges |
+| `download.html` | Companion app | QR handoff, included-with-device copy, illustrative app screens, and no separate access request |
 
 ## System
 
