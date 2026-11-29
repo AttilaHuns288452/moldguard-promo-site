@@ -1,6 +1,6 @@
 # MoldGuard — Promo Site
 
-Promotional website for **MoldGuard**, a one-time hardware product for **one small enclosed room**. The unit monitors room conditions, scores sustained mold risk, and responds with a **built-in thermoelectric dehumidifier**. Current price: **PHP 9,994**, with no subscription. Companion app access is provided by request.
+The promotional site for **MoldGuard**, a one-time hardware product for **one small enclosed room**. The unit monitors room conditions, scores sustained mold risk, responds with a **built-in thermoelectric dehumidifier**, and includes a companion app. Current price: **PHP 9,994**, with no subscription.
 
 Live: https://attilahuns288452.github.io/moldguard-promo-site/
 
@@ -28,7 +28,7 @@ Untracked QA and Figma artifacts are preserved and are not part of this alignmen
 
 ## Conversion contract
 
-Every primary CTA says `Request a quote` and points to `contact.html`. `View the app` is secondary. The app page states that no live app-store listings exist and that access is provided by request. Store badges remain non-clickable placeholders until official URLs exist. The contact form uses Google Forms, not a `mailto:` form action.
+Every primary CTA says `Request a quote` and points to `contact.html`. `View the app` is secondary. The companion app page presents the app as included with the device. Store artwork remains non-clickable until official URLs exist. The contact form uses Google Forms, not a `mailto:` form action.
 
 ## Content governance
 

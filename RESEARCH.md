@@ -58,7 +58,7 @@ Sources: current local HTML inspection, `README.md`, [GitHub Pages](https://docs
 
 ### 7. Visual differentiation should come from product evidence and one signature motif
 
-- The current landing page uses a single buyer story: room problem → system response → offer → quote. Older research notes about repeated sections are historical audit notes, not current requirements.
+- The current landing page uses a single buyer story: room problem → system response → offer → quote. The full data flow is on `how-it-works.html`; the app page shows the included companion app.
 
 **Decision:** Use one authored device artwork system consistently, keep the Mold Risk Index as the single signature motif, merge the landing-page loop into one section, and move the full diagram to `how-it-works.html` in a closed disclosure.
 
