@@ -11,7 +11,7 @@
 | C5 | The supplied GLB is a source measurement for approximate enclosure dimensions. | `public/moldguard.glb` / measured product source | Use only as `Approx. 318 × 255 × 159 mm`, qualified; omit otherwise |
 | C6 | The device is not a mold diagnostic or substitute for professional inspection. | Product brief and footer disclaimer | Required safety limitation |
 | C7 | One-time hardware purchase at PHP 9,994 with no subscription. | Current product brief and offer source | Approved customer-facing offer |
-| C8 | App access is provided by request; no live app-store listing exists. | Current product brief and store status | Do not claim a live store download |
+| C8 | Companion app is included with the MoldGuard device; the site does not ask visitors to request separate access or email the team. | Current product brief and app page | Approved app narrative |
 | C9 | Primary conversion is Request a quote to `contact.html`; View the app is secondary. | Static site conversion contract | Required CTA contract |
 | C10 | Store badges are placeholders and non-clickable until official listings exist. | `download.html` | Required honesty boundary |
 | C11 | The device is not an external, customer-supplied, paired, or multi-room system. | Current product brief | Do not claim own-dehumidifier compatibility or multi-room coverage |
