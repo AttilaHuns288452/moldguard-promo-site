@@ -96,10 +96,46 @@ Fresh direct Chromium run after the cleanup loop:
 
 Fresh desktop and mobile screenshot review found no release-blocking layout, overflow, or shell defects. Remaining honest product-quality cap: the device and app visuals are illustrative placeholders, store listings are not live, and public pricing remains unresolved.
 
-## Round 4: performance and final polish, 2026-11-29
+## Round 6: final legacy verification, 2026-11-29
 
-- Converted the main local raster assets to WebP and added a hero preload/fetch priority hint.
-- Fixed the mobile menu button accessible-name audit by keeping its visible `Menu` label as its accessible name.
-- Lighthouse home-page run: Performance 94, Accessibility 100, Best Practices 100, SEO 100.
-- Lighthouse metrics: LCP 2.5 seconds, FCP 2.5 seconds, CLS 0.012, total transfer approximately 344 KiB.
-- Re-ran the 25-case Chromium matrix after the final changes: zero overflow, broken images, missing alt text, console/page errors, visible small controls, or canonical mismatches. Google Forms interception still passed with the expected fields.
+The tracked static pages were re-read after the alignment pass. Residual scans across served HTML and `site.js` found no old CTA labels, external-dehumidifier wording, multi-room claims, fake store destinations, numeric threshold bands, or stale developer app labels. The remaining `mailto:` links are intentional direct fallback links; the form itself posts to Google Forms.
+
+Additional checks:
+
+- `git diff --check` pass.
+- `node --check site.js` pass.
+- HTML parsing, link/asset scan, canonical/OG scan and no-store-href scan pass.
+- Existing final-round evidence remains preserved; no real Google Forms enquiry was submitted.
+
+
+### Scope
+
+Aligned the tracked legacy static GitHub Pages surface to the current canonical product facts from the sibling product: one small enclosed room, built-in thermoelectric dehumidifier, one-time price PHP 9,994, no subscription, app access by request, no public numeric threshold, and no live app-store links. Existing untracked QA and Figma artifacts were preserved.
+
+### Changed
+
+- Replaced external, connected, paired, and customer-supplied dehumidifier language with the built-in thermoelectric model.
+- Reframed the site around one small enclosed room and removed the visible multi-room/multi-unit FAQ claim.
+- Kept every primary CTA as `Request a quote` to `contact.html`; changed the contact closing secondary action to `View the app` and removed the direct-email CTA from that button position.
+- Updated app-page title, metadata, and visible copy to say no live app-store listings exist and access is provided by request. Store badges remain non-clickable placeholders.
+- Removed visible numeric risk examples and threshold-style copy from customer-facing mocks where they conflicted with the current boundary. Kept only qualitative or explicitly illustrative demo labels.
+- Added the canonical one-time price where the current product facts require it. No unqualified customer-facing dimensions were added.
+- Updated PRODUCT.md, messaging.md, README.md, and this log to match the current product facts and static-site contract.
+
+### Verification
+
+Fresh verification for this round:
+
+- `git diff --check`
+- `node --check site.js`
+- `python3 -m py_compile build-figma-board.py generate_qr.py`
+- HTML parse, local-link, local-asset, canonical/OG, CTA, form-action, store-badge, and residual source scans: 6 pages parsed, 96 local references, 84 anchors, 10 primary CTAs, 5 canonical/OG sets, 2 badges, and 8 preserved artifacts checked
+- Existing Playwright QA availability checked; no project Playwright test suite is present in this static repository. Existing `.qa/final-round/` artifacts were preserved and not treated as a fresh run.
+- No real Google Forms submission was sent.
+
+### Remaining risks
+
+- Device and app visuals remain illustrative placeholders.
+- App-store listings and URLs are not live; the QR remains a page handoff.
+- Delivery, warranty, service, and final production details remain quote-confirmed.
+- Legacy untracked Figma/QA artifacts may contain older copy, but they were explicitly preserved and are not served as the canonical root pages.

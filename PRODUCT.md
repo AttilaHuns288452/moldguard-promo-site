@@ -1,60 +1,62 @@
-# Product
+# MoldGuard Product Brief
 
-<!-- impeccable:product-schema 1 -->
+## Purpose
 
-## Platform
+MoldGuard is a real IoT product being built and sold as a one-time hardware purchase: room sensing, a Mold Risk Index, a built-in thermoelectric dehumidifier, and companion app access by request. The public site is a sales funnel: every path ends at a conversation or quotation request, never checkout.
 
-web
+## Offer
 
-## Stack
+- One business model: a one-time hardware sale. **PHP 9,994**, one payment, no subscription or monthly monitoring fee.
+- Retail availability, certification, delivery, warranty, and service terms are confirmed in a written quotation. No payment is taken on this site.
+- The device is scoped to **one small enclosed room**. Do not claim whole-house, open-plan, multi-room, or multi-unit coverage.
+- The product includes its own **built-in thermoelectric dehumidifier**. Do not describe it as controlling an external, paired, or customer-supplied dehumidifier.
+- Customer-facing enclosure dimensions may use **Approx. 318 × 255 × 159 mm** only when qualified as a source measurement from the supplied GLB; otherwise omit them.
+- The exact numeric automation threshold is unresolved and is not customer-facing. Use qualitative risk language instead.
+- Not a mold diagnostic and no guaranteed prevention. Existing mold requires professional remediation.
+- App/dashboard values remain illustrative and labelled. No app-store listing exists; app access is provided by request.
 
-Static HTML/CSS, no build step. The incumbent repo ships plain HTML pages with one shared stylesheet; the user asked to keep this structure and get a high-fidelity visual pass, not a framework migration.
+## Copy and claims
+
+- The legacy surface uses the pages in this repository directly. Keep its static HTML/CSS/vanilla JS architecture.
+- Every primary CTA says `Request a quote` and points to `contact.html`. `View the app` is secondary and points to `download.html`.
+- Store badges are non-clickable placeholders until real listings exist.
+- The contact form keeps its Google Forms transport and mailto fallback. A sent submission means only that the request left the browser.
 
 ## Users
 
-Primary: Filipino homeowners, renters, dormitory and small-property managers evaluating an IoT mold-prevention device. Secondary: the eight-student capstone team and evaluators, for whom this promo site is the product's public face.
-
-## Product Purpose
-
-MoldGuard is a compact IoT device plus web dashboard plus mobile app that senses humidity, temperature, and VOCs; scores a proprietary Mold Risk Index (humidity + temperature + sustained exposure duration, not a single threshold); and automatically runs a Peltier dehumidifier when risk rises — closing the loop before mold is visible. Success for this site: a visitor understands the problem, the loop, and requests a quote.
+- Renters and small property owners dealing with one humidity-prone enclosed room.
+- Larger households, dormitories, property managers, and multi-room views are future or planned scope, not current product claims.
 
 ## Positioning
 
-Mold-specific closed-loop prevention — sense, score, act, report — at a fixed development fee with full ownership and no subscription, for renters and small property owners priced out of building-grade systems. A competitor could copy the sensors; it could not copy the risk model or the price posture.
+MoldGuard is presented as a system that reasons about humidity, temperature, and sustained exposure instead of reacting to one number. It is not a mold diagnostic and does not replace professional inspection.
 
-## Operating Context
+## Information architecture
 
-Philippine homes: ~30°C and 80% RH indoor air; mold colonizes above 75% surface humidity; dew point ~26.2°C at 80% RH. Placement: tabletop or wall-mounted in bathrooms, closets, basements. All site claims are governed by `messaging.md` — every sentence traces to `moldguard-proposal.pdf` via the C1–C22 register; draft claims are flagged ⚠️ with owning open questions Q1–Q6.
+| Route | Purpose |
+|---|---|
+| `/` | Outcome-led hero, one-room product story, ownership model, price, and quote action |
+| `/features` | Mold-specific intelligence, built-in dehumidification, comparison, and limitations |
+| `/how-it-works` | Sense → analyze → respond → protect loop, one-room setup, and FAQ |
+| `/contact` | Quotation request, direct contact, next steps, and team |
+| `/download` | App-access-by-request page, QR handoff, and non-clickable pending store badges |
 
-## Capabilities and Constraints
+## Technical status
 
-No backend on this site yet (contact form build note pending, Q4). No numeric risk scale, formula, or thresholds published (rule R3). No testimonials, case studies, deployment counts, or pricing numbers. Comparison table keeps the honest drawbacks column for MoldGuard itself (Q6, recommendation: keep). Team shown as names + roles only (Q5 default). FAQ answers marked [DRAFT] need team confirmation (Q1, Q3, Q4).
+- Stack: static HTML/CSS and vanilla JavaScript.
+- Contact: Google Forms when configured, with a mailto fallback. The response is not stored by this site.
+- Dashboard and app values are illustrative demo data and are labelled as such in the UI.
 
-## Brand Commitments
+## Source and uncertainty register
 
-User-pinned palette: the simplified 4-role system — PAPER #F7F8F6 (warm
-off-white foundation), DARK #183B43 (navy-green primary dark), INK #213132
-(body text grays), TEAL #2D9A91 (the only loud accent: primary CTA, key data,
-active states). Legacy alias tokens kept for compatibility: --sky #8FBDB8
-(muted teal-gray, existing chart rules only), --beige = paper. Steel tokens
-(#687979/#465754) alias the muted grays. Amber/coral/green retired. The site
-reads navy-green + white dominant, clean and domestic, not instrument-themed.
-User-pinned: keep the four-page structure (Landing / Features / How it works /
-Contact) and the existing messaging verbatim. "Get Started" must lead to a
-download page offering the mobile app with a QR code (fake for now).
-Fake/placeholder photography is user-approved for this build.
+- Canonical product facts are maintained in the sibling React product brief and messaging register.
+- The supplied GLB is the source measurement for the qualified approximate dimensions.
+- Do not convert planned features, unresolved BOM details, or numeric mock values into unqualified production claims.
 
-## Evidence on Hand
+## Current acceptance criteria
 
-- `moldguard-proposal.pdf` — 12-page source of every claim (C1–C22).
-- `messaging.md` — claim register, deliberate omissions, open questions.
-- Contact facts: moldguard.dev.team@gmail.com · 0992 543 0608 · team roster §12.
-- Real photography: none. All imagery must be authored synthetic placeholder material (stock photos of the *category* — interiors, humidity, devices — are user-approved as fake photos), labeled internally as replaceable.
-- Reference palette image: `/home/attila/Downloads/491024461_1075338854405101_5701765375661750483_n.jpg` (736×1104, 65.6% #dfe7ec / 16% #567b8d / 14.7% #2f4157, mean luminance 183, high contrast).
-
-## Product Principles
-
-1. Honest prevention, not miracle claims — the drawbacks column stays.
-2. The closed loop (Sense → Score → Act → Report) is the story every page retells.
-3. Claim discipline: nothing on the site outside the C-register without a ⚠️ flag.
-4. Fixed-fee ownership is the trust differentiator — never bury it.
+- Every route renders without horizontal overflow.
+- One small enclosed room, built-in thermoelectric dehumidifier, PHP 9,994 one-time price, no subscription, and app access by request remain consistent.
+- Demo values remain explicitly illustrative.
+- Forms expose labels, validation, and a truthful fallback.
+- Static checks and browser QA run before release.

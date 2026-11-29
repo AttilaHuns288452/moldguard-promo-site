@@ -1,8 +1,6 @@
 # MoldGuard — Promo Site
 
-Promotional website for **MoldGuard**, an IoT mold-risk prevention and detection
-system: a compact sensor unit, web dashboard, and companion app that score a live
-Mold Risk Index and activate a connected dehumidifier automatically.
+Promotional website for **MoldGuard**, a one-time hardware product for **one small enclosed room**. The unit monitors room conditions, scores sustained mold risk, and responds with a **built-in thermoelectric dehumidifier**. Current price: **PHP 9,994**, with no subscription. Companion app access is provided by request.
 
 Live: https://attilahuns288452.github.io/moldguard-promo-site/
 
@@ -10,47 +8,35 @@ Live: https://attilahuns288452.github.io/moldguard-promo-site/
 
 | File | Page | Sections |
 |---|---|---|
-| `index.html` | Landing | hero · problem · Meet MoldGuard · Sense/Score/Act · features · ownership · placement · CTA |
-| `features.html` | Features | flagship MRI + dial · feature rows · comparison · specs accordion · CTA |
-| `how-it-works.html` | How it works | closed loop · stages · placement · FAQ (centered, ~660px) · CTA |
-| `contact.html` | Contact | lead form · direct channels · next steps · team roster · CTA |
-| `download.html` | Get the app | centered app-download handoff: QR · scan instruction · official store badges |
+| `index.html` | Landing | one-room product story · price · ownership · quote CTA |
+| `features.html` | Features | risk engine · built-in dehumidification · comparison · limitations |
+| `how-it-works.html` | How it works | closed loop · one-room setup · FAQ · CTA |
+| `contact.html` | Contact | quote form · direct channels · next steps · team roster |
+| `download.html` | App access by request | QR handoff · non-clickable pending store badges |
 
 ## System
 
-Static HTML + one shared stylesheet (`site.css`) and a small vanilla script
-(`site.js`) for the mobile menu and Google Forms contact state. There is no
-build step. Contact-form field mapping and the browser-only success boundary are
-documented in [`GOOGLE-FORM.md`](GOOGLE-FORM.md).
-Figma-safe by construction: static layouts, authored SVG, no animation-dependent
-content. The import-ready board is regenerated with:
+Static HTML + one shared stylesheet (`site.css`) and a small vanilla script (`site.js`) for the mobile menu and Google Forms contact state. There is no build step. Contact-form field mapping and the browser-only success boundary are documented in [`GOOGLE-FORM.md`](GOOGLE-FORM.md).
+
+Figma-safe by construction: static layouts, authored SVG, no animation-dependent content. The import-ready board is regenerated with:
 
 ```
 python3 build-figma-board.py    # -> figma/MoldGuard_All_4.html (5 frames, 1280px)
 ```
 
-The pre-existing Figma board artifacts are intentionally left untouched during
-this conversion pass.
+Untracked QA and Figma artifacts are preserved and are not part of this alignment round.
 
-## Design system
+## Conversion contract
 
-`DESIGN.md` is the contract: warm off-white foundation, deep blue, and indigo
-as the single loud accent, Bricolage Grotesque display / Figtree text / Spline
-Sans Mono for measurements and row numbers only, flat elevation, editorial
-lists over card grids. Severity and state are communicated with typography and
-contrast, never color-coded lamps.
+Every primary CTA says `Request a quote` and points to `contact.html`. `View the app` is secondary. The app page states that no live app-store listings exist and that access is provided by request. Store badges remain non-clickable placeholders until official URLs exist. The contact form uses Google Forms, not a `mailto:` form action.
 
 ## Content governance
 
-All claims trace to `moldguard-proposal.pdf` via the register in
-[`messaging.md`](messaging.md) (C1–C22). Nothing goes on the site that the
-proposal doesn't support. Demo numbers shown in mockups are labeled illustrative.
+Current product facts and visible claim boundaries are maintained in [`PRODUCT.md`](PRODUCT.md) and [`messaging.md`](messaging.md). No numeric risk threshold or multi-room claim is customer-facing. Approximate dimensions appear only when qualified as a source measurement.
 
 ## QR / store links
 
-`generate_qr.py` generates a real, decode-verified QR code. Its destination is
-the `APP_DOWNLOAD_URL` constant; store-listing URLs get wired into the badges
-at launch (marked in `download.html`). Regenerate after changing:
+`generate_qr.py` generates the QR handoff. Its destination is the `APP_DOWNLOAD_URL` constant. It currently points to the app-access page because no live app-store listing exists. Regenerate after changing:
 
 ```
 python3 generate_qr.py
@@ -58,5 +44,4 @@ python3 generate_qr.py
 
 ## Status
 
-Presentation-ready prototype. Footer disclaimers (prototype build, not a mold
-diagnostic) are deliberate and stay.
+Legacy static GitHub Pages surface aligned to the current product facts. Remaining product-quality limits are illustrative imagery, pending store URLs, and quote-confirmed delivery/service details.
