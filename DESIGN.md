@@ -100,18 +100,16 @@ Messaging is frozen to `messaging.md` C-register. Risk states use Safe / Watch /
 index — the landing content sections: (1) light editorial hero (category line,
 h1, one paragraph, Request a quote + app secondary link, showcase panel with
 device image + one-room app status), (2) proof strip and problem (4-item editorial
-numbered list with condensation context), (3) solution "Meet MoldGuard." with
-the consistent illustrative device placeholder, (4) "Sense.
-Score. Act." 3-step section, (5) features (6-item editorial two-column list),
+numbered list with condensation context), (3) system story "See the system before you buy." with
+one consistent illustrative device treatment, (4) "See what changes in the room" section,
+(5) features (6-item editorial two-column list),
 (6) own-it band, (7) where-it-lives photo section, (8) deep-blue final CTA. The
 Mold Risk Index panel moved to features.html; the ecosystem/system diagram
 moved to how-it-works.html.
 
 features (duo: qualitative risk dial + VOC, rows, statement, comparison, spec
 accordions) · how-it-works (loop diagram, 4 stages alternating, setup rows,
-wide photo, FAQ) · contact (Google Forms enquiry form, direct fallback,
-channel rows, 3-step rows, roster of 8) · **download** (app access by request,
-QR card and non-clickable pending store badges). Every primary "Request a quote" leads to
+download (companion app included with the device, QR handoff and illustrative app screens). Every primary "Request a quote" leads to
 `contact.html`.
 
 ## Motion
