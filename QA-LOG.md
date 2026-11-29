@@ -95,3 +95,11 @@ Fresh direct Chromium run after the cleanup loop:
 - Google Forms request intercepted locally with exact name, email, phone, role, message, and `fvv/pageHistory/fbzx` fields. No real request was submitted.
 
 Fresh desktop and mobile screenshot review found no release-blocking layout, overflow, or shell defects. Remaining honest product-quality cap: the device and app visuals are illustrative placeholders, store listings are not live, and public pricing remains unresolved.
+
+## Round 4: performance and final polish, 2026-11-29
+
+- Converted the main local raster assets to WebP and added a hero preload/fetch priority hint.
+- Fixed the mobile menu button accessible-name audit by keeping its visible `Menu` label as its accessible name.
+- Lighthouse home-page run: Performance 94, Accessibility 100, Best Practices 100, SEO 100.
+- Lighthouse metrics: LCP 2.5 seconds, FCP 2.5 seconds, CLS 0.012, total transfer approximately 344 KiB.
+- Re-ran the 25-case Chromium matrix after the final changes: zero overflow, broken images, missing alt text, console/page errors, visible small controls, or canonical mismatches. Google Forms interception still passed with the expected fields.
