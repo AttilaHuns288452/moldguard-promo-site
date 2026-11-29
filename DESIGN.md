@@ -59,9 +59,9 @@ the hero showcase panel (`--shadow-card`) and raised phone mocks
 
 ## Components (all in site.css)
 
-Sticky blurred header · logo (shield-arc mark + wordmark) · buttons
+Sticky header · logo (shield-arc mark + wordmark) · buttons
 (`--accent-ink` primary, ghost, light-on-dark; 9–10px radius; labels name the
-action: "Get Started") · editorial numbered lists (`.problist`: 2-col hairline
+action: "Request a quote") · editorial numbered lists (`.problist`: 2-col hairline
 grid, mono index + title + one sentence) · alternating solution rows
 (`.solrow`: large visual + number + title + one line, left/right alternating) ·
 numbered steps (`.steps3`: hairline top rule, 01/02/03 columns) · features
@@ -112,10 +112,11 @@ visible copy; sentences are short, benefit-first, plain product-team voice.
 
 ## Page inventory
 
-index — the 8 content sections: (1) light editorial hero (category line, h1,
-one paragraph, Get Started + See how it works, showcase panel with device SVG
-+ phone app screen), (2) problem (4-item editorial numbered list), (3) solution
-"Meet MoldGuard." (3 alternating rows: device / dashboard / app), (4) "Sense.
+index — the landing content sections: (1) light editorial hero (category line,
+h1, one paragraph, Request a quote + app secondary link, showcase panel with
+device image + phone app screen), (2) proof strip and problem (4-item editorial
+numbered list with condensation context), (3) solution "Meet MoldGuard." with
+the consistent illustrative device placeholder, (4) "Sense.
 Score. Act." 3-step section, (5) features (6-item editorial two-column list),
 (6) own-it band, (7) where-it-lives photo section, (8) deep-blue final CTA. The
 Mold Risk Index panel moved to features.html; the ecosystem/system diagram
@@ -123,13 +124,14 @@ moved to how-it-works.html.
 
 features (duo: dial flagship + VOC, rows, statement, comparison, spec
 accordions) · how-it-works (loop diagram, 4 stages alternating, setup rows,
-wide photo, FAQ) · contact (real mailto form, channel rows, 3-step rows,
-roster of 8) · **download** (Get Started destination: QR card, store pills,
-phone stage, perk rows). Every "Get Started" leads to `download.html`.
+wide photo, FAQ) · contact (Google Forms enquiry form, direct fallback,
+channel rows, 3-step rows, roster of 8) · **download** (secondary app handoff:
+QR card and pending store badges). Every primary "Request a quote" leads to
+`contact.html`.
 
 ## Motion
 
-Live-dot pulse (2.4s) only; reduced-motion kills it. Everything else static.
+The site is static. There are no CSS animations, transitions, or keyframes.
 
 ## Accessibility floor
 

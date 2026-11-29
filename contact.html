@@ -5,27 +5,28 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-<meta name="description" content="Talk to the MoldGuard team about your space, get a fixed-fee quote, installation, and training.">
+<meta name="description" content="Request a MoldGuard quote or ask about the device, app, setup, availability, or your damp space.">
 <link rel="canonical" href="https://attilahuns288452.github.io/moldguard-promo-site/contact.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MoldGuard">
-<meta property="og:title" content="MoldGuard · Contact / Get started">
-<meta property="og:description" content="Talk to the MoldGuard team about your space, get a fixed-fee quote, installation, and training.">
+<meta property="og:title" content="MoldGuard · Request a quote">
+<meta property="og:description" content="Request a MoldGuard quote or ask about the device, app, setup, availability, or your damp space.">
 <meta property="og:url" content="https://attilahuns288452.github.io/moldguard-promo-site/contact.html">
 <meta property="og:image" content="https://attilahuns288452.github.io/moldguard-promo-site/assets/og-card.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="MoldGuard — Know mold is coming before it shows">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="MoldGuard · Contact / Get started">
-<meta name="twitter:description" content="Talk to the MoldGuard team about your space, get a fixed-fee quote, installation, and training.">
+<meta name="twitter:title" content="MoldGuard · Request a quote">
+<meta name="twitter:description" content="Request a MoldGuard quote or ask about the device, app, setup, availability, or your damp space.">
 <meta name="twitter:image" content="https://attilahuns288452.github.io/moldguard-promo-site/assets/og-card.png">
 
-<title>MoldGuard · Contact / Get started</title>
+<title>MoldGuard · Request a quote</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,700&family=Figtree:wght@400;500;600;700&family=Spline+Sans+Mono:wght@450;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=7">
+<link rel="stylesheet" href="site.css?v=11">
+<script src="site.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -43,12 +44,13 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
       </svg>
       <span class="logo-word">MoldGuard</span>
     </a>
-    <div class="navlinks">
+    <div class="navlinks" id="main-menu">
       <a href="features.html">Features</a>
       <a href="how-it-works.html">How it works</a>
       <a href="contact.html" aria-current="page">Contact</a>
     </div>
-    <a class="btn btn-primary" href="download.html">Get Started</a>
+    <a class="btn btn-primary" href="contact.html">Request a quote</a>
+    <button class="menu-toggle" type="button" data-menu-button aria-controls="main-menu" aria-expanded="false">Menu</button>
   </nav>
 </header>
 <main id="main">
@@ -63,27 +65,29 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
   </div>
 </section>
 
-<!-- ================= GET STARTED / LEAD FORM ================= -->
+<!-- ================= QUOTE ENQUIRY FORM ================= -->
 <section class="section-tight" id="get-started">
   <div class="page grid grid-2" style="gap:44px; align-items:start;">
     <div>
-      <h2>Start the conversation.</h2>
-      <form class="card form-card" style="margin-top:18px;" action="mailto:moldguard.dev.team@gmail.com" method="post" enctype="text/plain">
+      <h2>Request a quote.</h2>
+      <form id="contact-form" class="card form-card" style="margin-top:18px;" action="https://docs.google.com/forms/d/e/1FAIpQLSf4Vruzlbu0oIySPNBW33dVq05tpY9ytPglLXfUCvEMlsTyEg/formResponse" method="post">
+        <div class="honeypot" aria-hidden="true"><label for="f-company">Company</label><input id="f-company" name="company" tabindex="-1" autocomplete="off"></div>
         <div class="field">
-          <label for="f-name">Name</label>
-          <input id="f-name" name="name" type="text" autocomplete="name" placeholder="Your name" required>
+          <label for="f-name">Name <span aria-hidden="true">*</span></label>
+          <input id="f-name" name="entry.273512640" type="text" autocomplete="name" placeholder="Your name" aria-describedby="f-name-help" required>
+          <p id="f-name-help" class="form-note">Required.</p>
         </div>
         <div class="field">
-          <label for="f-email">Email</label>
-          <input id="f-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+          <label for="f-email">Email <span aria-hidden="true">*</span></label>
+          <input id="f-email" name="emailAddress" type="email" autocomplete="email" placeholder="you@example.com" required>
         </div>
         <div class="field">
           <label for="f-phone">Phone <span class="opt">(optional)</span></label>
-          <input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="09xx xxx xxxx">
+          <input id="f-phone" name="entry.1363306184" type="tel" autocomplete="tel" placeholder="09xx xxx xxxx">
         </div>
         <div class="field">
           <label for="f-role">I am a…</label>
-          <select id="f-role" name="role">
+          <select id="f-role" name="entry.638060326">
             <option>Homeowner</option>
             <option>Renter</option>
             <option>Property manager</option>
@@ -91,13 +95,20 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
           </select>
         </div>
         <div class="field">
-          <label for="f-msg">Message</label>
-          <textarea id="f-msg" name="message" placeholder="Tell us about your space, or ask us anything…"></textarea>
+          <label for="f-msg">Message <span aria-hidden="true">*</span></label>
+          <textarea id="f-msg" name="entry.1184808363" aria-describedby="f-msg-help" placeholder="Tell us about your space, or ask us anything…" required></textarea>
+          <p id="f-msg-help" class="form-note">This is an enquiry, not an order.</p>
         </div>
-        <button class="btn btn-primary btn-lg" type="submit">Send message</button>
-        <p class="form-note">No backend yet, submissions route to
-        moldguard.dev.team@gmail.com via your mail app.</p>
+        <p id="form-status" class="form-status" role="status" aria-live="polite" hidden></p>
+        <p id="form-error" class="form-error" role="alert" hidden></p>
+        <button class="btn btn-primary btn-lg" type="submit">Send enquiry</button>
+        <p class="form-note">Sent through Google Forms. Because this is a browser-only form, success means the request left your browser. Need a direct fallback? <a href="mailto:moldguard.dev.team@gmail.com">Email moldguard.dev.team@gmail.com</a>.</p>
       </form>
+      <div id="form-success" class="form-success" role="status" aria-live="polite" tabindex="-1" hidden>
+        <h2>Enquiry sent.</h2>
+        <p>The request left your browser through Google Forms. This is an enquiry, not an order. If you need to follow up, email <a href="mailto:moldguard.dev.team@gmail.com">moldguard.dev.team@gmail.com</a>.</p>
+        <button class="btn btn-ghost" type="button" data-form-reset style="margin-top:18px;">Send another enquiry</button>
+      </div>
     </div>
 
     <div>
@@ -105,23 +116,22 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
       <div class="rows" style="margin-top:18px;">
         <div class="row" style="grid-template-columns:120px 1fr;">
           <span class="idx" style="font-family:var(--font-text); text-transform:none; letter-spacing:.02em; font-weight:600;">Email</span>
-          <div><p><strong style="overflow-wrap:anywhere;">moldguard.dev.team@gmail.com</strong><br>
+          <div><p><a href="mailto:moldguard.dev.team@gmail.com">moldguard.dev.team@gmail.com</a><br>
           General inquiries and quotes, replies from the dev team.</p></div>
         </div>
         <div class="row" style="grid-template-columns:120px 1fr;">
           <span class="idx" style="font-family:var(--font-text); text-transform:none; letter-spacing:.02em; font-weight:600;">Phone</span>
-          <div><p><strong>0992 543 0608</strong><br>
+          <div><p><a href="tel:+639925430608">0992 543 0608</a><br>
           Call to discuss the quote, request more information, or anything else.</p></div>
         </div>
         <div class="row" style="grid-template-columns:120px 1fr;">
           <span class="idx" style="font-family:var(--font-text); text-transform:none; letter-spacing:.02em; font-weight:600;">Quote</span>
-          <div><p>Sign the proposal's first page and return it by email or post, details in
-          the document itself. Approved by our course advisor.</p></div>
+          <div><p>Sign the proposal's first page and return it by email or post, as explained in the document.</p></div>
         </div>
         <div class="row" style="grid-template-columns:120px 1fr; border-bottom:none;">
           <span class="idx" style="font-family:var(--font-text); text-transform:none; letter-spacing:.02em; font-weight:600;">App</span>
           <div><p>Just want the app? The MoldGuard companion shows live risk scores and alerts.
-          <a href="download.html" style="color:var(--accent-ink); font-weight:600;">Download it →</a></p></div>
+          <a href="download.html" style="color:var(--accent-ink); font-weight:600;">View the app →</a></p></div>
         </div>
       </div>
     </div>
@@ -132,12 +142,12 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
 <section class="section section-alt">
   <div class="page">
     <div class="section-head">
-      <h2>From message to mold-free in three steps.</h2>
+      <h2>From message to quote in three steps.</h2>
     </div>
     <div class="rows">
       <div class="row"><span class="idx">01</span><h3>Tell us your space</h3><p>Rooms, size, and where humidity hits hardest, the form or a quick call covers it.</p></div>
       <div class="row"><span class="idx">02</span><h3>Get your quote</h3><p>MoldGuard is a fixed-cost build: itemized hardware, one development fee, full ownership, no proprietary ecosystem. We'll walk you through it.</p></div>
-      <div class="row"><span class="idx">03</span><h3>Installation &amp; handover</h3><p>We handle on-site or remote installation, user training, and documentation handover.</p></div>
+      <div class="row"><span class="idx">03</span><h3>Installation &amp; handover</h3><p>Installation support, user training, and documentation handover are part of the deployment.</p></div>
     </div>
   </div>
 </section>
@@ -172,7 +182,7 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
         <p class="lede" style="margin-top:6px;">One message starts the conversation.</p>
       </div>
       <div style="display:flex; flex-wrap:wrap; gap:12px;">
-        <a class="btn btn-light btn-lg" href="#get-started">Send a message</a>
+        <a class="btn btn-light btn-lg" href="contact.html#get-started">Request a quote</a>
         <a class="btn btn-lg" href="mailto:moldguard.dev.team@gmail.com" style="background:rgba(232,234,246,.08); border-color:rgba(232,234,246,.3); color:var(--on-dark);">Email us directly</a>
       </div>
     </div>
@@ -190,11 +200,12 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
       <a href="index.html">Home</a>
       <a href="features.html">Features</a>
       <a href="how-it-works.html">How it works</a>
-      <a href="download.html">Get the app</a>
+      <a href="contact.html">Request a quote</a>
+      <a href="download.html">View the app</a>
     </div>
     <div style="font-size:14px; overflow-wrap:anywhere;">
       moldguard.dev.team@gmail.com<br>
-      0992 543 0608
+<a href="tel:+639925430608">0992 543 0608</a>
     </div>
   </div>
   <div class="page fine" style="font-family:var(--font-text); text-transform:none; letter-spacing:.01em; font-size:12.5px;">

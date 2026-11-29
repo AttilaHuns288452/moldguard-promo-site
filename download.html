@@ -5,12 +5,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-<meta name="description" content="Get the MoldGuard companion app. Scan the QR code or download from Google Play and the App Store.">
+<meta name="description" content="See the MoldGuard companion app handoff. Store listings are coming soon, or request a quote for the hardware.">
 <link rel="canonical" href="https://attilahuns288452.github.io/moldguard-promo-site/download.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MoldGuard">
 <meta property="og:title" content="MoldGuard · Get the app">
-<meta property="og:description" content="Monitor your home from anywhere. Scan to get the MoldGuard app.">
+<meta property="og:description" content="See the MoldGuard companion app handoff. Store listings are coming soon, or request a quote for the hardware.">
 <meta property="og:url" content="https://attilahuns288452.github.io/moldguard-promo-site/download.html">
 <meta property="og:image" content="https://attilahuns288452.github.io/moldguard-promo-site/assets/og-card.png">
 <meta property="og:image:width" content="1200">
@@ -18,14 +18,15 @@
 <meta property="og:image:alt" content="MoldGuard — Know mold is coming before it shows">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="MoldGuard · Get the app">
-<meta name="twitter:description" content="Monitor your home from anywhere. Scan to get the MoldGuard app.">
+<meta name="twitter:description" content="See the MoldGuard companion app handoff. Store listings are coming soon, or request a quote for the hardware.">
 <meta name="twitter:image" content="https://attilahuns288452.github.io/moldguard-promo-site/assets/og-card.png">
 
 <title>MoldGuard · Get the app</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,700&family=Figtree:wght@400;500;600;700&family=Spline+Sans+Mono:wght@450;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=7">
+<link rel="stylesheet" href="site.css?v=11">
+<script src="site.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -40,12 +41,13 @@
       </svg>
       <span class="logo-word">MoldGuard</span>
     </a>
-    <div class="navlinks">
+    <div class="navlinks" id="main-menu">
       <a href="features.html">Features</a>
       <a href="how-it-works.html">How it works</a>
       <a href="contact.html">Contact</a>
     </div>
-    <a class="btn btn-ghost" href="contact.html">Talk to us</a>
+    <a class="btn btn-primary" href="contact.html">Request a quote</a>
+    <button class="menu-toggle" type="button" data-menu-button aria-controls="main-menu" aria-expanded="false">Menu</button>
   </nav>
 </header>
 <main id="main">
@@ -54,8 +56,7 @@
 <section class="section-tight">
   <div class="page dl-hero">
     <h1>Get the MoldGuard&nbsp;app.</h1>
-    <p class="lede">Monitor your home from anywhere.</p>
-
+    <p class="store-status" role="status">Store listings coming soon. The QR below is a temporary site handoff, not an app-store download.</p>
     <div class="dl-cluster">
       <div class="qr-frame">
         <!-- Real QR (generate_qr.py, decode-verified). Encodes this page's download URL as the
@@ -65,19 +66,14 @@
              App Store   https://apps.apple.com/app/<app-id> -->
         <img src="download-qr.svg" alt="QR code linking to the MoldGuard app download page" width="220" height="220">
       </div>
-      <p class="dl-scan">Scan to get the app</p>
-      <div class="store-badges">
-        <!-- Placeholder destinations until store listings are live: both point at this page
-             (same smart-link policy as the QR). Swap hrefs at launch:
-             Google Play https://play.google.com/store/apps/details?id=<package>
-             App Store   https://apps.apple.com/app/<app-id> -->
-        <a href="https://attilahuns288452.github.io/moldguard-promo-site/download.html" aria-label="Get it on Google Play (link goes live with the store listing)">
-          <img src="assets/google-play-badge.png" alt="Get it on Google Play" width="161" height="62">
-        </a>
-        <a href="https://attilahuns288452.github.io/moldguard-promo-site/download.html" aria-label="Download on the App Store (link goes live with the store listing)">
-          <img src="assets/appstore-badge.svg" alt="Download on the App Store" width="180" height="62">
-        </a>
+      <p class="dl-scan">Scan to view the app handoff</p>
+      <p class="store-status">App-store links will appear here when the listings are live.</p>
+      <div class="store-badges" aria-label="App stores coming soon">
+        <!-- Placeholder destinations until store listings are live. -->
+        <span class="store-badge-soon"><img src="assets/google-play-badge.png" alt="Google Play listing coming soon" width="161" height="62"></span>
+        <span class="store-badge-soon"><img src="assets/appstore-badge.svg" alt="App Store listing coming soon" width="180" height="62"></span>
       </div>
+      <a class="btn btn-ghost btn-lg" href="contact.html#get-started">Request a quote</a>
     </div>
   </div>
 </section>
@@ -94,10 +90,12 @@
       <a href="features.html">Features</a>
       <a href="how-it-works.html">How it works</a>
       <a href="contact.html">Contact</a>
+      <a href="contact.html">Request a quote</a>
+      <a href="download.html">View the app</a>
     </div>
     <div class="mono">
       moldguard.dev.team@gmail.com<br>
-      0992 543 0608
+<a href="tel:+639925430608">0992 543 0608</a>
     </div>
   </div>
   <div class="page fine">

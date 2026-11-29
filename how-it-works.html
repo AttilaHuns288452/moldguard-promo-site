@@ -7,7 +7,7 @@
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <meta name="description" content="How MoldGuard works: sense the room, analyze the real mold risk, respond automatically, and protect with history and alerts.">
 <link rel="canonical" href="https://attilahuns288452.github.io/moldguard-promo-site/how-it-works.html">
-<meta property="og:type" content="article">
+<meta property="og:type" content="website">
 <meta property="og:site_name" content="MoldGuard">
 <meta property="og:title" content="MoldGuard · How it works">
 <meta property="og:description" content="How MoldGuard works: sense the room, analyze the real mold risk, respond automatically, and protect with history and alerts.">
@@ -25,7 +25,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,700&family=Figtree:wght@400;500;600;700&family=Spline+Sans+Mono:wght@450;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=7">
+<link rel="stylesheet" href="site.css?v=11">
+<script src="site.js" defer></script>
 <style>
 /* ---- page-local: stage connector (between steps, not at page edges) ---- */
 .stepgrid { position: relative; }
@@ -44,7 +45,7 @@
 
 /* ---- page-local: app glimpse chrome (canonical app IA, marketing density) ---- */
 .app-ui { background: var(--deeper); border: 1px solid rgba(232,234,246,.14); border-radius: 20px; overflow: hidden; font-family: var(--font-text); color: var(--on-dark); }
-.au-status { display: flex; justify-content: space-between; padding: 10px 14px 2px; font-size: 10px; color: var(--on-dark-2); }
+.au-status { display: flex; justify-content: space-between; padding: 10px 14px 2px; font-size: 12px; color: var(--on-dark-2); }
 .au-body { padding: 10px 14px 14px; }
 .au-hi { font-size: 13.5px; font-weight: 650; color: var(--on-dark); margin-bottom: 8px; }
 .au-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
@@ -85,12 +86,13 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
       </svg>
       <span class="logo-word">MoldGuard</span>
     </a>
-    <div class="navlinks">
+    <div class="navlinks" id="main-menu">
       <a href="features.html">Features</a>
       <a href="how-it-works.html" aria-current="page">How it works</a>
       <a href="contact.html">Contact</a>
     </div>
-    <a class="btn btn-primary" href="download.html">Get Started</a>
+    <a class="btn btn-primary" href="contact.html">Request a quote</a>
+    <button class="menu-toggle" type="button" data-menu-button aria-controls="main-menu" aria-expanded="false">Menu</button>
   </nav>
 </header>
 <main id="main">
@@ -136,6 +138,54 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
             fill="none" stroke="#5C68A8" stroke-width="2" stroke-dasharray="5 5"/>
       <path d="M 126 12 L 133 2 L 140 12" fill="none" stroke="#5C68A8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
     </svg>
+    <details class="flow-detail">
+      <summary>See the full data flow</summary>
+      <div class="flow-wrap">
+        <svg class="flow-svg" viewBox="0 0 1000 600" role="img"
+          aria-label="Full MoldGuard data-flow diagram. Room sensing feeds environmental analysis, a Mold Risk Index demo value of 38, automatic response, dehumidifier control, and a feedback path.">
+          <g font-family="Figtree, sans-serif" fill="#2B2B2B" text-anchor="middle">
+            <rect x="365" y="24" width="270" height="58" rx="12" fill="#FFFFFF" stroke="#3F51B5" stroke-width="1.5"/>
+            <text x="500" y="50" font-size="16" font-weight="650">Room sensing</text>
+            <text x="500" y="70" font-size="12" fill="#666666">Temperature · humidity · air quality</text>
+
+            <path d="M500 82 V118" stroke="#666666" stroke-opacity=".55" stroke-width="1.5"/>
+            <path d="M494 110 L500 120 L506 110" fill="none" stroke="#666666" stroke-opacity=".55" stroke-width="1.5"/>
+
+            <rect x="365" y="120" width="270" height="58" rx="12" fill="#FFFFFF" stroke="#E3DED6" stroke-width="1.5"/>
+            <text x="500" y="146" font-size="16" font-weight="650">Environmental analysis</text>
+            <text x="500" y="166" font-size="12" fill="#666666">Readings become a room picture</text>
+
+            <path d="M500 178 V214" stroke="#666666" stroke-opacity=".55" stroke-width="1.5"/>
+            <path d="M494 206 L500 216 L506 206" fill="none" stroke="#666666" stroke-opacity=".55" stroke-width="1.5"/>
+
+            <rect x="365" y="216" width="270" height="88" rx="12" fill="#FFFFFF" stroke="#3F51B5" stroke-width="1.5"/>
+            <text x="500" y="244" font-size="15" font-weight="650">Mold Risk Index</text>
+            <text x="500" y="286" font-family="Spline Sans Mono, monospace" font-size="40" font-weight="600" fill="#1E3680">38</text>
+            <text x="500" y="301" font-size="11" fill="#666666">Illustrative demo data only</text>
+
+            <path d="M500 304 V340" stroke="#666666" stroke-opacity=".55" stroke-width="1.5"/>
+            <path d="M494 332 L500 342 L506 332" fill="none" stroke="#666666" stroke-opacity=".55" stroke-width="1.5"/>
+
+            <rect x="365" y="342" width="270" height="58" rx="12" fill="#FFFFFF" stroke="#E3DED6" stroke-width="1.5"/>
+            <text x="500" y="368" font-size="16" font-weight="650">Automatic response</text>
+            <text x="500" y="388" font-size="12" fill="#666666">Risk state drives the next action</text>
+
+            <path d="M500 400 V436" stroke="#666666" stroke-opacity=".55" stroke-width="1.5"/>
+            <path d="M494 428 L500 438 L506 428" fill="none" stroke="#666666" stroke-opacity=".55" stroke-width="1.5"/>
+
+            <rect x="365" y="438" width="270" height="58" rx="12" fill="#FFFFFF" stroke="#E3DED6" stroke-width="1.5"/>
+            <text x="500" y="464" font-size="16" font-weight="650">Dehumidifier control</text>
+            <text x="500" y="484" font-size="12" fill="#666666">Works with the connected unit</text>
+
+            <path d="M635 467 H790 V150 H638" fill="none" stroke="#3F51B5" stroke-opacity=".85" stroke-width="2" stroke-dasharray="6 5"/>
+            <path d="M646 144 L636 150 L646 156" fill="none" stroke="#3F51B5" stroke-opacity=".85" stroke-width="2"/>
+            <text x="836" y="310" transform="rotate(90 836 310)" font-size="12" fill="#2F3F9E">feedback to analysis</text>
+          </g>
+        </svg>
+        <p class="flow-lede">The system senses the room, scores the pattern over time, responds through dehumidification, and reports the result back to the app and dashboard.</p>
+        <p class="flow-note">Illustrative demo data only.</p>
+      </div>
+    </details>
   </div>
 </section>
 
@@ -172,9 +222,7 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
       <span class="stage-tag"><i>02</i> <span class="stageword">ANALYZE</span></span>
       <h2>Score the risk, not just a number.</h2>
       <p>The Mold Risk Index combines humidity, temperature, and <em>how long</em> those
-      conditions persist, instead of reacting to a single humidity threshold. That's
-      what makes the prediction early: it catches the window where mold <em>can</em>
-      start, before it does. Outdoor forecast data sharpens that window further.</p>
+      conditions persist, instead of reacting to a single humidity reading.</p>
     </div>
     <div class="hero-stage" style="min-height:360px; place-items:center; padding:30px 24px 26px;">
       <div class="dial-wrap" style="width:100%;" aria-hidden="true">
@@ -206,10 +254,7 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
     <div class="step-copy">
       <span class="stage-tag"><i>03</i> <span class="stageword">RESPOND</span></span>
       <h2>Act: dehumidify, no hands.</h2>
-      <p>When the index crosses the risk threshold, MoldGuard switches the connected
-      dehumidifier on and pulls moisture back down, closing the loop without you
-      touching anything. Extracted water collects in the removable 1&nbsp;L tank,
-      monitored so you're told before it's full.</p>
+      <p>When risk rises, MoldGuard can switch a connected dehumidifier on. The exact unit and water-handling arrangement are confirmed in the quote.</p>
     </div>
     <div class="resp-mock" aria-hidden="true">
       <svg viewBox="0 0 300 190" style="width:100%; height:auto; display:block;">
@@ -249,21 +294,21 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
     </div>
     <div>
       <div class="app-ui" aria-hidden="true">
-        <div class="au-status"><span>9:41</span><span>MoldGuard</span><span>&nbsp;</span></div>
+        <div class="au-status"><span>Demo</span><span>MoldGuard</span><span>&nbsp;</span></div>
         <div class="au-body">
           <p class="au-hi">Home</p>
           <div class="au-cards">
             <div class="au-card">
-              <b>42%</b><span class="au-state">Safe</span>
+              <b>38/100</b><span class="au-state">Demo data: low</span>
               <small>28°C · 55% RH</small>
               <small>Living Room Pod</small>
               <small class="au-run">Standby</small>
             </div>
             <div class="au-card au-crit">
-              <b>88%</b><span class="au-state">Critical</span>
-              <small>30°C · 82% RH</small>
-              <small>Master Bedroom Pod</small>
-              <small class="au-run au-run-on">Dehumidifying</small>
+              <b>38/100</b><span class="au-state">Demo data: elevated</span>
+              <small>Closet · elevated</small>
+              <small>Dehumidifier</small>
+              <small class="au-run au-run-on">Running</small>
             </div>
           </div>
         </div>
@@ -272,15 +317,15 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
       <div class="alert-list" style="margin-top:14px;">
         <div class="alert-card">
           <b>High Condensation Risk Detected</b>
-          <span>Master Bedroom sustained 80% RH at 30°C for 4+ hours. Dehumidifier auto-activated.</span>
+          <span>Demo data: closet elevated. Dehumidifier running.</span>
         </div>
         <div class="alert-card">
           <b>Water Tank Near Capacity</b>
-          <span>Tank at 90% capacity. Empty tank to prevent automatic system pause.</span>
+          <span>Demo data: water tank near capacity. Empty the tank when notified.</span>
         </div>
         <div class="alert-card">
           <b>Water Tank Removed</b>
-          <span>Magnetic reed switch disconnected. Dehumidification relay disengaged for safety.</span>
+          <span>Tank state is reported in the app so the system can pause when needed.</span>
         </div>
       </div>
     </div>
@@ -323,15 +368,11 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
       </details>
       <details class="acc">
         <summary>How does it detect mold risk?</summary>
-        <div class="acc-body">The Mold Risk Index combines humidity, temperature, and how long
-        those conditions persist, instead of reacting to a single humidity threshold. That is
-        what makes it early: it flags the window where mold can start, before it does.</div>
+        <div class="acc-body">The Mold Risk Index combines humidity, temperature, and how long those conditions persist. It is an illustrative product concept, not a published medical or diagnostic threshold.</div>
       </details>
       <details class="acc">
         <summary>Does it control a dehumidifier?</summary>
-        <div class="acc-body">Yes. MoldGuard works with its paired semiconductor dehumidifier:
-        the risk engine switches it on and off automatically. The system pairs with the Gaabor
-        dehumidifier specified in the quote.</div>
+        <div class="acc-body">MoldGuard is designed to control a connected dehumidifier. The exact unit and setup are confirmed in the quote.</div>
       </details>
       <details class="acc">
         <summary>What does the app show?</summary>
@@ -352,29 +393,19 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
       </details>
       <details class="acc">
         <summary>What maintenance does it need?</summary>
-        <div class="acc-body">Periodic emptying of the 1&nbsp;L water tank (you get an alert
-        before it's full) and a dedicated power source: that's the honest list, straight
-        from our own comparison table.</div>
+        <div class="acc-body">Maintenance depends on the final connected unit. The quote confirms the power, water-handling, and care requirements.</div>
       </details>
       <details class="acc">
         <summary>Does it work without the internet?</summary>
-        <div class="acc-body">The device buffers readings locally when connectivity drops
-        and syncs once reconnected; the dashboard, app, and history services run
-        hosted, so there's nothing to maintain on your machine.</div>
+        <div class="acc-body">Connectivity behavior is still being confirmed. The team can explain what is available for the quoted setup.</div>
       </details>
       <details class="acc">
         <summary>How much does it cost?</summary>
-        <div class="acc-body">MoldGuard builds its intelligence around an off-the-shelf
-        dehumidifier with open, individually-sourced components: a fixed, itemized hardware
-        cost, a single fixed development fee, full client ownership, and only minimal,
-        predictable cloud service costs at small scale. Exact figures come from the team's
-        quote, not published on the site.</div>
+        <div class="acc-body">Pricing is not published yet. Request a quote for the current fixed-cost ownership proposal and availability.</div>
       </details>
       <details class="acc">
         <summary>Who is it for?</summary>
-        <div class="acc-body">Renters, households, dormitories, and small property managers:
-        anyone who wants affordable, vendor-agnostic mold monitoring without a
-        building-management system built for towers.</div>
+        <div class="acc-body">The intended audience includes renters, households, dormitories, and small property managers who need clear room monitoring.</div>
       </details>
     </div>
   </div>
@@ -386,11 +417,11 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
     <div class="cta-band">
       <div>
         <h2>Prevention that runs itself.</h2>
-        <p class="lede" style="margin-top:6px;">Get started with MoldGuard, or ask the team anything.</p>
+        <p class="lede" style="margin-top:6px;">Tell us about your space, or view the app.</p>
       </div>
       <div style="display:flex; flex-wrap:wrap; gap:12px;">
-        <a class="btn btn-light btn-lg" href="download.html">Get the app</a>
-        <a class="btn btn-lg" href="contact.html" style="background:rgba(232,234,246,.08); border-color:rgba(232,234,246,.3); color:var(--on-dark);">Contact us</a>
+        <a class="btn btn-light btn-lg" href="contact.html">Request a quote</a>
+        <a class="btn btn-lg" href="download.html" style="background:rgba(232,234,246,.08); border-color:rgba(232,234,246,.3); color:var(--on-dark);">View the app</a>
       </div>
     </div>
   </div>
@@ -407,11 +438,12 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
       <a href="index.html">Home</a>
       <a href="features.html">Features</a>
       <a href="contact.html">Contact</a>
-      <a href="download.html">Get the app</a>
+      <a href="contact.html">Request a quote</a>
+      <a href="download.html">View the app</a>
     </div>
     <div style="font-size:14px; overflow-wrap:anywhere;">
       moldguard.dev.team@gmail.com<br>
-      0992 543 0608
+<a href="tel:+639925430608">0992 543 0608</a>
     </div>
   </div>
   <div class="page fine" style="font-family:var(--font-text); text-transform:none; letter-spacing:.01em; font-size:12.5px;">

@@ -5,12 +5,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-<meta name="description" content="What MoldGuard monitors and how it responds: the Mold Risk Index engine, automatic dehumidification, analytics and history, alerts, and automations.">
+<meta name="description" content="What MoldGuard monitors and how it responds: humidity, temperature, sustained exposure, supplementary VOC context, automatic dehumidification, analytics, and alerts.">
 <link rel="canonical" href="https://attilahuns288452.github.io/moldguard-promo-site/features.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MoldGuard">
 <meta property="og:title" content="MoldGuard · Features">
-<meta property="og:description" content="What MoldGuard monitors and how it responds: the Mold Risk Index engine, automatic dehumidification, analytics and history, alerts, and automations.">
+<meta property="og:description" content="What MoldGuard monitors and how it responds: humidity, temperature, sustained exposure, supplementary VOC context, automatic dehumidification, analytics, and alerts.">
 <meta property="og:url" content="https://attilahuns288452.github.io/moldguard-promo-site/features.html">
 <meta property="og:image" content="https://attilahuns288452.github.io/moldguard-promo-site/assets/og-card.png">
 <meta property="og:image:width" content="1200">
@@ -18,14 +18,15 @@
 <meta property="og:image:alt" content="MoldGuard — Know mold is coming before it shows">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="MoldGuard · Features">
-<meta name="twitter:description" content="What MoldGuard monitors and how it responds: the Mold Risk Index engine, automatic dehumidification, analytics and history, alerts, and automations.">
+<meta name="twitter:description" content="What MoldGuard monitors and how it responds: humidity, temperature, sustained exposure, supplementary VOC context, automatic dehumidification, analytics, and alerts.">
 <meta name="twitter:image" content="https://attilahuns288452.github.io/moldguard-promo-site/assets/og-card.png">
 
 <title>MoldGuard · Features</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,700&family=Figtree:wght@400;500;600;700&family=Spline+Sans+Mono:wght@450;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=7">
+<link rel="stylesheet" href="site.css?v=11">
+<script src="site.js" defer></script>
 <style>
 /* ---- page-local: capability showcase ---- */
 .cap { display: grid; grid-template-columns: 1.05fr 1fr; gap: 44px; align-items: center; padding: 44px 0; }
@@ -62,11 +63,11 @@
 
 /* alert card */
 .alert-phone { background: var(--deeper); border-radius: 20px; border: 1px solid var(--line-strong); overflow: hidden; }
-.ap-status { display: flex; justify-content: space-between; padding: 10px 16px 6px; font-size: 10px; color: var(--on-dark-2); }
+.ap-status { display: flex; justify-content: space-between; padding: 10px 16px 6px; font-size: 12px; color: var(--on-dark-2); }
 .ap-note { margin: 2px 12px 14px; background: rgba(232,234,246,.06); border: 1px solid rgba(232,234,246,.16); border-radius: 12px; padding: 11px 13px; color: var(--on-dark); }
 .ap-note b { display: block; font-size: 12.5px; }
-.ap-note span { display: block; font-size: 11.5px; line-height: 1.45; color: var(--on-dark-2); margin-top: 2px; }
-.ap-app { font-size: 9.5px; color: var(--on-dark-2); margin-bottom: 6px; }
+.ap-note span { display: block; font-size: 12px; line-height: 1.45; color: var(--on-dark-2); margin-top: 2px; }
+.ap-app { font-size: 12px; color: var(--on-dark-2); margin-bottom: 6px; }
 
 /* automation rule row */
 .rule { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
@@ -92,12 +93,13 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
       </svg>
       <span class="logo-word">MoldGuard</span>
     </a>
-    <div class="navlinks">
+    <div class="navlinks" id="main-menu">
       <a href="features.html" aria-current="page">Features</a>
       <a href="how-it-works.html">How it works</a>
       <a href="contact.html">Contact</a>
     </div>
-    <a class="btn btn-primary" href="download.html">Get Started</a>
+    <a class="btn btn-primary" href="contact.html">Request a quote</a>
+    <button class="menu-toggle" type="button" data-menu-button aria-controls="main-menu" aria-expanded="false">Menu</button>
   </nav>
 </header>
 <main id="main">
@@ -109,13 +111,26 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
       <h1>Mold-specific intelligence, end to&nbsp;end.</h1>
       <p class="lede" style="margin-top:16px;">
         Warm, humid rooms are mold's ideal habitat. Most dehumidifiers see one
-        number, humidity. MoldGuard reads the full picture, humidity, temperature, exposure
-        duration, and virtual dew point margin, adds weather foresight, and responds on its own.</p>
+        number, humidity. MoldGuard reads humidity, temperature, and sustained exposure
+        duration together, then responds to the pattern instead of one reading.</p>
     </div>
     <div class="photo ph-4x3">
       <img src="assets/condensation.jpg" alt="Warm air meeting cold stone in a bath" loading="lazy">
       <figcaption>Warm air meets cold stone, and condensation waits</figcaption>
     </div>
+  </div>
+</section>
+
+<section class="section-tight">
+  <div class="page grid grid-2" style="align-items:center;">
+    <div>
+      <h2>See the app's role at a glance.</h2>
+      <p class="lede">The companion app brings room status, alerts, and control into one place. The interface below is an existing illustrative reference, not a final MoldGuard screen.</p>
+    </div>
+    <figure class="app-reference">
+      <img src="assets/app-reference/image7.png" alt="Illustrative smart-home app dashboard reference showing a home view and device controls" loading="lazy" width="180" height="393">
+      <figcaption>Illustrative interface reference, not a final product screen</figcaption>
+    </figure>
   </div>
 </section>
 
@@ -164,7 +179,7 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
   <div class="page">
     <div class="section-head">
       <h2>What MoldGuard does for you.</h2>
-      <p class="lede">Six capabilities, one loop: each one exists so you never have to think about mold again.</p>
+      <p class="lede">Five capabilities, one loop. Each one exists to make the room easier to understand and manage.</p>
     </div>
 
     <!-- 1 · Automatic Dehumidification: 3-step strip -->
@@ -210,13 +225,12 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
       <div class="cap-copy">
         <div class="feat-num">Environmental Sensors</div>
         <h3>Every number the risk engine needs.</h3>
-        <p>Temperature, humidity, and air quality measured together, continuously,
-        so the risk score is built on the full picture, not one input.</p>
+        <p>Humidity, temperature, and sustained exposure duration inform the Mold Risk Index. The illustrative score is a demo, not a published threshold or diagnosis.</p>
       </div>
       <div class="cap-vis" aria-hidden="true">
         <div class="mock cap-tight">
           <div class="mock-pad">
-            <p class="mono-label">Living Room Pod</p>
+            <p class="mono-label">Illustrative room data</p>
             <div class="sens-grid" style="grid-template-columns:1fr 1fr; gap:8px; margin-top:10px;">
               <div class="sens"><span class="mono-label">Temperature</span><b>28.0°C</b></div>
               <div class="sens"><span class="mono-label">Humidity</span><b>55% RH</b></div>
@@ -232,9 +246,7 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
       <div class="cap-copy">
         <div class="feat-num">Analytics &amp; History</div>
         <h3>Look back at any room, any week.</h3>
-        <p>Humidity, temperature, and dew point trends are logged over time, with
-        multi-room and multi-unit views for larger households, dormitories, or
-        property managers.</p>
+        <p>Temperature and humidity trends can be reviewed over time. The dashboard view is illustrative, and final room and unit scope are confirmed before delivery.</p>
       </div>
       <div class="cap-vis" aria-hidden="true">
         <div class="mock">
@@ -252,7 +264,7 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
             <div class="ch-lines">
               <span><i style="background:#3F51B5;"></i>Humidity</span>
               <span><i style="background:#223172;"></i>Temperature</span>
-              <span><i style="background:#A6B4EC; height:2px; background-image:linear-gradient(90deg,#A6B4EC 60%,transparent 0); background-size:5px 2px;"></i>Dew point</span>
+              <span><i style="background:#A6B4EC; height:2px;"></i>Dew point</span>
             </div>
             <div class="ch-rng"><div class="seg"><span>24 Hours</span><span>7 Days</span><span class="on">30 Days</span></div></div>
           </div>
@@ -265,12 +277,11 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
       <div class="cap-copy">
         <div class="feat-num">Alerts</div>
         <h3>Told the moment it matters.</h3>
-        <p>Real-time push notifications as risk rises, so a room never waits
-        for you to check on it.</p>
+        <p>Alerts can call attention to a changing room so you know when to check it.</p>
       </div>
       <div class="cap-vis" aria-hidden="true">
         <div class="alert-phone cap-tight">
-          <div class="ap-status"><span>9:41</span><span>&nbsp;</span></div>
+          <div class="ap-status"><span>Demo</span><span>&nbsp;</span></div>
           <div class="ap-note">
             <p class="ap-app">MOLDGUARD</p>
             <b>High Condensation Risk Detected</b>
@@ -285,15 +296,14 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
       <div class="cap-copy">
         <div class="feat-num">Automations</div>
         <h3>Rules that read like plain English.</h3>
-        <p>The loop's decisions are visible, not hidden in a black box: the rule
-        the system runs is written right on the screen.</p>
+        <p>The visible rule shows how an automatic response follows a changing risk pattern.</p>
       </div>
       <div class="cap-vis" aria-hidden="true">
         <div class="mock" style="width:100%;">
           <div class="mock-pad">
             <p class="mono-label" style="margin-bottom:10px;">Automation</p>
             <div class="rule">
-              <span class="rr">When <b>Mold Risk Index</b> stays above <b>75</b></span>
+              <span class="rr">When <b>the risk pattern</b> stays high</span>
               <span class="arr">→</span>
               <span class="rr rr-on">Run the dehumidifier</span>
             </div>
@@ -341,8 +351,7 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
           <tr class="row-hl">
             <td><strong>MoldGuard V1.0 (ours)</strong></td>
             <td>Mold Risk Index (humidity + temperature + duration), supplementary VOC context,
-                predictive weather integration, closed-loop auto-dehumidification, water-tank
-                monitoring, web + mobile dashboard</td>
+                closed-loop auto-dehumidification, web + mobile dashboard</td>
             <td>Fixed development fee</td>
             <td>Requires dedicated power source; periodic water-tank emptying</td>
           </tr>
@@ -362,38 +371,27 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
     <div class="measure">
       <details class="acc">
         <summary>Humidity &amp; temperature sensing</summary>
-        <div class="acc-body">SHT41 sensor module, high-accuracy temperature and relative
-        humidity measurement for the risk engine's core inputs.</div>
+        <div class="acc-body">The proposal identifies humidity and temperature as core inputs. Final sensor model and accuracy are confirmed in the quote, not asserted here.</div>
       </details>
       <details class="acc">
         <summary>VOC / air-quality sensing</summary>
-        <div class="acc-body">SGP40 VOC sensor, supplementary air-quality context, read
-        alongside humidity, temperature, and duration, never as a standalone mold verdict.</div>
+        <div class="acc-body">A VOC sensor adds supplementary air-quality context alongside humidity, temperature, and duration. It is not a standalone mold verdict.</div>
       </details>
       <details class="acc">
         <summary>Dehumidification unit</summary>
-        <div class="acc-body">A Gaabor 2-in-1 semiconductor dehumidifier (1&nbsp;L tank) is
-        switched safely by an SSR-40DA solid-state relay: the ESP32's low-voltage logic controls
-        220&nbsp;V AC mains with strict electrical isolation. A VL53L0X time-of-flight sensor and
-        magnetic reed switch monitor tank fill and seating.</div>
+        <div class="acc-body">MoldGuard is designed to control a connected dehumidifier. The exact unit, electrical interface, and tank arrangement are confirmed in the quote.</div>
       </details>
       <details class="acc">
         <summary>Brain &amp; connectivity</summary>
-        <div class="acc-body">ESP32-WROOM-32 (dual-core, WiFi + Bluetooth) publishes telemetry
-        and receives commands over MQTT via HiveMQ Cloud, on a pipeline built to stay stable
-        under fluctuating network conditions.</div>
+        <div class="acc-body">The dashboard and companion app are part of the proposed system. The final software stack and connectivity details are confirmed with the team.</div>
       </details>
       <details class="acc">
         <summary>Enclosure &amp; placement</summary>
-        <div class="acc-body">Sensors and controller mount in a compact ABS housing (1×200×300&nbsp;mm
-        boards) attached to the dehumidifier, with a removable 1&nbsp;L tank you empty when the
-        app tells you it's full.</div>
+        <div class="acc-body">The enclosure is intended for tabletop or wall-mounted placement near humidity-prone areas. Final dimensions and water-handling details are confirmed in the quote.</div>
       </details>
       <details class="acc">
         <summary>Software stack</summary>
-        <div class="acc-body">React + Tailwind web dashboard on Vercel, React Native mobile app,
-        Node.js/Express + TypeScript backend on Render, PostgreSQL (Neon) history store, MQTT
-        via HiveMQ Cloud, and Socket.IO real-time sync to clients.</div>
+        <div class="acc-body">The site includes a web dashboard and companion app for room status, history, alerts, and control. Final implementation details are confirmed before delivery.</div>
       </details>
     </div>
   </div>
@@ -408,8 +406,8 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
         <p class="lede" style="margin-top:6px;">From sensor reading to automatic response, the full loop, explained.</p>
       </div>
       <div style="display:flex; flex-wrap:wrap; gap:12px;">
-        <a class="btn btn-light btn-lg" href="download.html">Get the app</a>
-        <a class="btn btn-lg" href="how-it-works.html" style="background:rgba(232,234,246,.08); border-color:rgba(232,234,246,.3); color:var(--on-dark);">How it works →</a>
+        <a class="btn btn-light btn-lg" href="contact.html">Request a quote</a>
+        <a class="btn btn-lg" href="download.html" style="background:rgba(232,234,246,.08); border-color:rgba(232,234,246,.3); color:var(--on-dark);">View the app</a>
       </div>
     </div>
   </div>
@@ -426,11 +424,12 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
       <a href="index.html">Home</a>
       <a href="how-it-works.html">How it works</a>
       <a href="contact.html">Contact</a>
-      <a href="download.html">Get the app</a>
+      <a href="contact.html">Request a quote</a>
+      <a href="download.html">View the app</a>
     </div>
     <div style="font-size:14px; overflow-wrap:anywhere;">
       moldguard.dev.team@gmail.com<br>
-      0992 543 0608
+<a href="tel:+639925430608">0992 543 0608</a>
     </div>
   </div>
   <div class="page fine" style="font-family:var(--font-text); text-transform:none; letter-spacing:.01em; font-size:12.5px;">

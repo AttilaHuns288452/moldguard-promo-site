@@ -18,7 +18,10 @@ Live: https://attilahuns288452.github.io/moldguard-promo-site/
 
 ## System
 
-Static HTML + one shared stylesheet (`site.css`), no build step, no JavaScript.
+Static HTML + one shared stylesheet (`site.css`) and a small vanilla script
+(`site.js`) for the mobile menu and Google Forms contact state. There is no
+build step. Contact-form field mapping and the browser-only success boundary are
+documented in [`GOOGLE-FORM.md`](GOOGLE-FORM.md).
 Figma-safe by construction: static layouts, authored SVG, no animation-dependent
 content. The import-ready board is regenerated with:
 
@@ -26,14 +29,16 @@ content. The import-ready board is regenerated with:
 python3 build-figma-board.py    # -> figma/MoldGuard_All_4.html (5 frames, 1280px)
 ```
 
+The pre-existing Figma board artifacts are intentionally left untouched during
+this conversion pass.
+
 ## Design system
 
-`DESIGN.md` is the contract: 17-token palette (warm off-white foundation,
-deep blue-green `#183B43`, teal `#2D9A91` as the single accent, neutral gray
-borders/ink), Bricolage Grotesque display / Figtree text / Spline Sans Mono for
-measurements and row numbers only, flat elevation, editorial lists over card
-grids. Severity and state are communicated with typography and contrast, never
-color-coded lamps.
+`DESIGN.md` is the contract: warm off-white foundation, deep blue, and indigo
+as the single loud accent, Bricolage Grotesque display / Figtree text / Spline
+Sans Mono for measurements and row numbers only, flat elevation, editorial
+lists over card grids. Severity and state are communicated with typography and
+contrast, never color-coded lamps.
 
 ## Content governance
 

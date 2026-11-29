@@ -53,7 +53,7 @@ in this register, it isn't on the site.
 | Q1 | Does automatic dehumidification run offline (device-local decision) or does it require backend connectivity? Firmware behavior needed. | Firmware (Banting/Litang) | FAQ "without internet" |
 | Q2 | Public pricing posture: show "fixed fee, no subscription" only, or actual figures? | Palma + PM (Banting) | features bonus tile, FAQ |
 | Q3 | Can MoldGuard *replace* a standalone dehumidifier, or complement one? | Whole team | FAQ "do I still need a dehumidifier" |
-| Q4 | Quote/procurement flow for the "Get Started" CTA — what actually happens after form submit? | PM + Backend (Fajardo) | contact form build note |
+| Q4 | Quote/procurement flow for the "Request a quote" CTA — what actually happens after form submit? | PM + Backend (Fajardo) | contact form build note |
 | Q5 | Publish team members' personal emails on the site? Wireframe default: names + roles only. | Palma + team | contact team grid |
 | Q6 | Keep the honest "drawbacks" column for MoldGuard in the public comparison table? (Recommendation: yes — credibility.) | Palma | features comparison table |
 
