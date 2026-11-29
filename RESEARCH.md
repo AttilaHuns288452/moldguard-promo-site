@@ -58,7 +58,7 @@ Sources: current local HTML inspection, `README.md`, [GitHub Pages](https://docs
 
 ### 7. Visual differentiation should come from product evidence and one signature motif
 
-The current landing page uses multiple generated pod images and repeats the loop in `Meet MoldGuard`, the open data-flow diagram, and `Sense. Score. Act.` The Vercel reference build has a stronger product-story sequence, but it is a separate React application.
+- The current landing page uses a single buyer story: room problem → system response → offer → quote. Older research notes about repeated sections are historical audit notes, not current requirements.
 
 **Decision:** Use one authored device artwork system consistently, keep the Mold Risk Index as the single signature motif, merge the landing-page loop into one section, and move the full diagram to `how-it-works.html` in a closed disclosure.
 

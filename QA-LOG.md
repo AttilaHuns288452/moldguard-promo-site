@@ -13,7 +13,7 @@ Read-only baseline of the local static repository at commit `805ff9b`, plus brow
 - Primary `Get Started` links go to `download.html`, which is an app handoff rather than a quote path.
 - The QR payload and both store badges point back to the download page.
 - The contact form uses `mailto:` and has no loading, success, or error state.
-- The landing page repeats the loop in the Meet section, the open data-flow disclosure, and `Sense. Score. Act.`.
+- Older QA entries describe the baseline before the current sales pass. The served pages now use a single buyer story and companion app included with the device.
 - The local site uses `pod-hero.png`, `pod-meet.png`, and `pod-bath.png` as separate product-image assets.
 - The mobile header wraps the navigation into a second row instead of using a menu.
 - The local claim register says pricing, final proof, store listings, warranty, and several technical details remain unresolved.
@@ -110,7 +110,7 @@ Additional checks:
 
 ### Scope
 
-Aligned the tracked legacy static GitHub Pages surface to the current canonical product facts from the sibling product: one small enclosed room, built-in thermoelectric dehumidifier, one-time price PHP 9,994, no subscription, app access by request, no public numeric threshold, and no live app-store links. Existing untracked QA and Figma artifacts were preserved.
+- Earlier baseline copy referenced app access by request. The current served page presents the companion app as included with the device.
 
 ### Changed
 
